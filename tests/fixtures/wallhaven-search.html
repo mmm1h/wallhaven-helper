@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Wallhaven Fixture</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 32px;
+        background: #111827;
+        color: #fff;
+        font-family: "Source Sans Pro", sans-serif;
+      }
+
+      ul.thumbs {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(220px, 1fr));
+        gap: 16px;
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+
+      .thumb {
+        position: relative;
+        width: 100%;
+        height: 180px;
+        border-radius: 12px;
+        overflow: hidden;
+        background: linear-gradient(135deg, #334155 0%, #475569 100%);
+      }
+
+      .thumb::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(180deg, rgba(255, 255, 255, 0.04) 0%, rgba(0, 0, 0, 0.24) 100%);
+      }
+
+      .preview {
+        position: absolute;
+        inset: 0;
+      }
+
+      .thumb-info {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 14px;
+        background: rgba(0, 0, 0, 0.42);
+      }
+
+      .wall-favs,
+      .wall-res {
+        color: #fff;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section id="thumbs">
+        <ul class="thumbs">
+          <li data-seed="alpha">
+            <figure class="thumb thumb-a1" data-wallpaper-id="a1">
+              <a class="preview" href="https://wallhaven.cc/w/a1"></a>
+              <div class="thumb-info">
+                <span class="wall-res">1920 x 1080</span>
+                <a class="wall-favs" data-href="https://wallhaven.cc/wallpaper/fav/a1">15<i class="fa fa-fw fa-star"></i></a>
+              </div>
+            </figure>
+          </li>
+          <li data-seed="beta">
+            <figure class="thumb thumb-b2" data-wallpaper-id="b2">
+              <a class="preview" href="https://wallhaven.cc/w/b2"></a>
+              <div class="thumb-info">
+                <span class="wall-res">2560 x 1440</span>
+                <a class="wall-favs" data-href="https://wallhaven.cc/wallpaper/fav/b2">42<i class="fa fa-fw fa-star"></i></a>
+              </div>
+            </figure>
+          </li>
+          <li data-seed="gamma">
+            <figure class="thumb thumb-c3" data-wallpaper-id="c3">
+              <a class="preview" href="https://wallhaven.cc/w/c3"></a>
+              <div class="thumb-info">
+                <span class="wall-res">3840 x 2160</span>
+                <a class="wall-favs" data-href="https://wallhaven.cc/wallpaper/fav/c3">42<i class="fa fa-fw fa-star"></i></a>
+              </div>
+            </figure>
+          </li>
+          <li data-seed="delta">
+            <figure class="thumb thumb-d4" data-wallpaper-id="d4">
+              <a class="preview" href="https://wallhaven.cc/w/d4"></a>
+              <div class="thumb-info">
+                <span class="wall-res">1600 x 900</span>
+                <a class="wall-favs" data-href="https://wallhaven.cc/wallpaper/fav/d4">7<i class="fa fa-fw fa-star"></i></a>
+              </div>
+            </figure>
+          </li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>
